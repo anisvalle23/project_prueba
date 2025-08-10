@@ -1,0 +1,17 @@
+BinaryStoreTests 0 0
+RatingServiceTests 0 0
+GenreStatsServiceTests 0 0
+IndexStoreTests 0 0
+AudioEngineTests 0 0
+UserStatsServiceTests 0 0
+AdminStatsServiceTests 0 0
+BackupServiceTests 0 0
+---
+BinaryStoreTests
+RatingServiceTests
+GenreStatsServiceTests
+IndexStoreTests
+AudioEngineTests
+UserStatsServiceTests
+AdminStatsServiceTests
+BackupServiceTests

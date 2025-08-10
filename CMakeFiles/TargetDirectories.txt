@@ -1,0 +1,9 @@
+/Volumes/anis/spotifybycris/build/CMakeFiles/Streamr.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/StreamrTests.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/test.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/edit_cache.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/rebuild_cache.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/Streamr_autogen_timestamp_deps.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/Streamr_autogen.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/StreamrTests_autogen_timestamp_deps.dir
+/Volumes/anis/spotifybycris/build/CMakeFiles/StreamrTests_autogen.dir

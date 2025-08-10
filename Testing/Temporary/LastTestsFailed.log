@@ -1,0 +1,8 @@
+1:BinaryStoreTests
+2:RatingServiceTests
+3:GenreStatsServiceTests
+4:IndexStoreTests
+5:AudioEngineTests
+6:UserStatsServiceTests
+7:AdminStatsServiceTests
+8:BackupServiceTests

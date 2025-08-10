@@ -1,0 +1,203 @@
+Start testing: Aug 09 23:50 CST
+----------------------------------------------------------
+1/8 Testing: BinaryStoreTests
+1/8 Test: BinaryStoreTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestBinaryStore"
+Directory: /Volumes/anis/spotifybycris/build
+"BinaryStoreTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestBinaryStore *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestBinaryStore'.
+FAIL!  : TestBinaryStore::TestBinaryStore() Function not found: TestBinaryStore
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 3ms
+********* Finished testing of TestBinaryStore *********
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Failed.
+"BinaryStoreTests" end time: Aug 09 23:50 CST
+"BinaryStoreTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/8 Testing: RatingServiceTests
+2/8 Test: RatingServiceTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestRatingService"
+Directory: /Volumes/anis/spotifybycris/build
+"RatingServiceTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestRatingService *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestRatingService'.
+FAIL!  : TestRatingService::TestRatingService() Function not found: TestRatingService
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestRatingService *********
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Failed.
+"RatingServiceTests" end time: Aug 09 23:50 CST
+"RatingServiceTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/8 Testing: GenreStatsServiceTests
+3/8 Test: GenreStatsServiceTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestGenreStatsService"
+Directory: /Volumes/anis/spotifybycris/build
+"GenreStatsServiceTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestGenreStatsService *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestGenreStatsService'.
+FAIL!  : TestGenreStatsService::TestGenreStatsService() Function not found: TestGenreStatsService
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestGenreStatsService *********
+<end of output>
+Test time =   0.03 sec
+----------------------------------------------------------
+Test Failed.
+"GenreStatsServiceTests" end time: Aug 09 23:50 CST
+"GenreStatsServiceTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/8 Testing: IndexStoreTests
+4/8 Test: IndexStoreTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestIndexStore"
+Directory: /Volumes/anis/spotifybycris/build
+"IndexStoreTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestIndexStore *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestIndexStore'.
+FAIL!  : TestIndexStore::TestIndexStore() Function not found: TestIndexStore
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestIndexStore *********
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Failed.
+"IndexStoreTests" end time: Aug 09 23:50 CST
+"IndexStoreTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/8 Testing: AudioEngineTests
+5/8 Test: AudioEngineTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestAudioEngine"
+Directory: /Volumes/anis/spotifybycris/build
+"AudioEngineTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestAudioEngine *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestAudioEngine'.
+FAIL!  : TestAudioEngine::TestAudioEngine() Function not found: TestAudioEngine
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestAudioEngine *********
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Failed.
+"AudioEngineTests" end time: Aug 09 23:50 CST
+"AudioEngineTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/8 Testing: UserStatsServiceTests
+6/8 Test: UserStatsServiceTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestUserStatsService"
+Directory: /Volumes/anis/spotifybycris/build
+"UserStatsServiceTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestUserStatsService *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestUserStatsService'.
+FAIL!  : TestUserStatsService::TestUserStatsService() Function not found: TestUserStatsService
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestUserStatsService *********
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Failed.
+"UserStatsServiceTests" end time: Aug 09 23:50 CST
+"UserStatsServiceTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/8 Testing: AdminStatsServiceTests
+7/8 Test: AdminStatsServiceTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestAdminStatsService"
+Directory: /Volumes/anis/spotifybycris/build
+"AdminStatsServiceTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestAdminStatsService *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestAdminStatsService'.
+FAIL!  : TestAdminStatsService::TestAdminStatsService() Function not found: TestAdminStatsService
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestAdminStatsService *********
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Failed.
+"AdminStatsServiceTests" end time: Aug 09 23:50 CST
+"AdminStatsServiceTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: BackupServiceTests
+8/8 Test: BackupServiceTests
+Command: "/Volumes/anis/spotifybycris/build/StreamrTests" "TestBackupService"
+Directory: /Volumes/anis/spotifybycris/build
+"BackupServiceTests" start time: Aug 09 23:50 CST
+Output:
+----------------------------------------------------------
+********* Start testing of TestBackupService *********
+Config: Using QtTest library 6.9.1, Qt 6.9.1 (arm64-little_endian-lp64 shared (dynamic) release build; by Apple LLVM 16.0.0 (clang-1600.0.26.6)), macos 15.3
+Unknown test function: 'TestBackupService'.
+FAIL!  : TestBackupService::TestBackupService() Function not found: TestBackupService
+
+/Volumes/anis/spotifybycris/build/StreamrTests -functions
+lists all available test functions.
+
+Totals: 0 passed, 1 failed, 0 skipped, 0 blacklisted, 1ms
+********* Finished testing of TestBackupService *********
+<end of output>
+Test time =   0.02 sec
+----------------------------------------------------------
+Test Failed.
+"BackupServiceTests" end time: Aug 09 23:50 CST
+"BackupServiceTests" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Aug 09 23:50 CST

@@ -1,0 +1,36 @@
+Streamr Seed Data Structure
+==========================
+
+This directory will contain binary data files (.dat) for the application.
+Files are created by the application at runtime using the binary structures
+defined in src/domain/BinaryStructs.h
+
+Planned Data Files:
+- users.dat          - User accounts (UserBin structure)
+- artists.dat        - Artist profiles (ArtistBin structure)  
+- tracks.dat         - Music tracks catalog (TrackBin structure)
+- ratings.dat        - User ratings with linked lists (RatingBin structure)
+- rating_history.dat - Temporal rating history (RatingHistoryBin structure)
+- play_history.dat   - Playback tracking (PlayHistoryBin structure)
+- playlists.dat      - User playlists (PlaylistBin structure)
+- session.dat        - Current session data
+- indices.dat        - Serialized search indices
+
+Genres Supported (7):
+1. pop
+2. corridos
+3. cristianos
+4. electrónica
+5. reguetón
+6. rock
+7. clásicas
+
+Categories Supported (5):
+1. playlist
+2. recomendado
+3. favorito
+4. infantil
+5. instrumental
+
+All data files use packed binary structures for maximum performance
+as required by the PRD performance specifications (<150ms search with 10k tracks).
